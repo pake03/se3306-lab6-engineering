@@ -1,0 +1,4 @@
+<template><section class="login-card"><p class="eyebrow">AUTH GUARD / GUEST ROUTE</p><h1>粉丝列表需要登录。</h1><p>路由守卫会把你带回刚才的页面。顶栏的「登录演示账号」写入本地演示 token，然后继续访问原目标。</p><p class="redirect">这是前端体验层的拦截。真实数据仍必须由服务端验证 token 与权限。</p><RouterLink to="/user/42">先回到用户主页 →</RouterLink></section></template>
+<style scoped>
+.login-card{max-width:640px;margin:8vh auto;padding:clamp(26px,5vw,48px);border:1px solid #e0e6de;border-radius:18px;background:#fff}.eyebrow{font:11px 'DM Mono',monospace;letter-spacing:.12em;color:#76846e}.login-card h1{font-size:clamp(30px,5vw,46px);line-height:1.15}.login-card p{color:#68766d;line-height:1.8}.redirect{padding:14px;background:#f5f8f1;border-radius:9px;font-size:13px}.login-card a{display:inline-block;margin-top:12px;color:#536d49;text-decoration:none;font-weight:600}
+</style>
